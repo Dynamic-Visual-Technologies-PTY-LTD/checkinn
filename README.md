@@ -25,7 +25,7 @@
 > [!NOTE]
 > **Status: project shell.** The app is a placeholder home page. The booking system itself has not been built yet.
 
-## What it is
+## What it is 
 
 CheckInn is a simple hotel-booking web application: a guest searches for a hotel, views it, and books a stay. Finding the right hotel should not take a dozen filters, so the path from search to booking is kept short.
 
